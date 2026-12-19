@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>NOVARA TREND | Everyday essentials, elevated</title>
+  <meta name="description" content="Discover everyday essentials at NOVARA TREND. Ghana-first online shopping.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><span>N</span> NOVARA TREND</a>
+  <nav><a href="#shop">Shop</a><a href="#about">About</a><button id="cart-open" class="cart-button">Bag <b id="cart-count">0</b></button></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">THE EVERYDAY EDIT</p>
+      <h1>Good finds.<br><em>Better living.</em></h1>
+      <p>Thoughtful everyday essentials, selected to bring a little more style and ease to your day.</p>
+      <a class="button" href="#shop">Explore the collection</a>
+    </div>
+    <div class="hero-art"><div class="hero-circle">N<span>T</span></div><p>CURATED FOR YOUR EVERYDAY</p></div>
+  </section>
+  <section id="shop" class="shop-section">
+    <div class="section-heading"><div><p class="eyebrow">OUR COLLECTION</p><h2>Shop the edit</h2></div><p>Simple essentials. Thoughtful choices.</p></div>
+    <div class="filters" id="filters">
+      <button class="filter active" data-category="All">All</button>
+      <button class="filter" data-category="Tech">Tech</button>
+      <button class="filter" data-category="Accessories">Accessories</button>
+      <button class="filter" data-category="Home">Home</button>
+    </div>
+    <div id="products" class="product-grid"></div>
+  </section>
+  <section id="about" class="about-section"><p class="eyebrow">A LITTLE ABOUT US</p><h2>Style meets everyday simplicity.</h2><p>NOVARA TREND brings together useful, modern finds for life in Ghana. We work toward supplier-direct delivery, with order details confirmed before fulfilment.</p></section>
+</main>
+<footer><a class="brand" href="#"><span>N</span> NOVARA TREND</a><p>© <span id="year"></span> NOVARA TREND. All rights reserved.</p><p>Ghana · Customer support via WhatsApp</p></footer>
+
+<div id="cart-panel" class="cart-panel" aria-hidden="true">
+  <div class="cart-head"><h2>Your bag</h2><button id="cart-close" aria-label="Close bag">✕</button></div>
+  <div id="cart-items"></div>
+  <div class="cart-total"><span>Total</span><strong id="cart-total">GH₵0.00</strong></div>
+  <form id="checkout-form">
+    <h3>Delivery details</h3>
+    <label>Full name<input name="name" required autocomplete="name"></label>
+    <label>Email address<input name="email" type="email" required autocomplete="email"></label>
+    <label>Phone number<input name="phone" required autocomplete="tel" placeholder="e.g. 0241234567"></label>
+    <label>Delivery address<textarea name="address" required rows="2"></textarea></label>
+    <button class="button full" type="submit">Continue to secure payment</button>
+    <p class="small">Payment is processed securely by Paystack. Delivery fees and availability will be confirmed with you.</p>
+  </form>
+</div>
+<div id="overlay" class="overlay"></div>
+<div id="notice" class="notice" role="status"></div>
+<script src="store.js"></script>
+</body>
+</html>
